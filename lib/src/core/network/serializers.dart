@@ -90,7 +90,7 @@ extension AllMetaDataRequestJson on AllMetaData {
     }
 
     assert(installId.length >= 16);
-    // for backwards compatability we convert the old uuid to a nanoId
+    // for backwards compatibility we convert the old uuid to a nanoId
     final _installNanoId = uuidToNanoId(installId, maxLength: 32);
     values.addAll({'installId': nonNull(_installNanoId)});
 
